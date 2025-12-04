@@ -1,0 +1,22 @@
+{
+  "name": "website_tokotasadrian",
+  "version": "1.0.0",
+  "description": "Toko Tas Adrian - E-commerce Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo Building project... && node build.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "ecommerce",
+    "bags"
+  ],
+  "author": "Adrian",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
